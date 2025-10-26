@@ -5,7 +5,7 @@ const { Server } = require("socket.io");
 const generateResponse = require('./src/services/ai.service');
 
 const httpServer = createServer(app);
-const io = new Server(httpServer, { cors: { origin: "http://localhost:3001" } });
+const io = new Server(httpServer, { cors: { origin: ["http://localhost:3000","https://ai-chat-frontend-ten-pi.vercel.app/",] } });
 
 const chatdata =[]
 
